@@ -1,0 +1,5 @@
+pandas>=1.5
+numpy
+scikit-learn>=1.2
+joblib
+gradio>=4
